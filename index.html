@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jardim Ceci - Café | Joinville</title><meta name="robots" content="noindex">
+<meta name="description" content="Jardim Ceci - Café, R. Chapecó, 101, Saguaçu, Joinville. Veja o que tem e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@500;700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ind:#23277a;--noite:#14164f;--rosa:#f4b3a5;--rosa2:#fbd9cf;--creme:#fff4ea;--turq:#128f90;--verm:#c8283a;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Nunito Sans',sans-serif;color:var(--noite);background:var(--creme);line-height:1.55;font-size:17px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'DynaPuff',cursive;font-weight:700;line-height:1.08}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+section{padding:72px 0}
+.lab{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--turq);margin-bottom:12px}
+.dep .lab{color:var(--ind)}
+.esc .lab{color:var(--rosa)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;font-weight:800;text-decoration:none;font-size:17px;background:var(--verm);color:#fff;border:0;cursor:pointer}
+.btn.l{background:transparent;color:#fff;border:2px solid var(--rosa)}
+/* topo */
+.topo{background:var(--ind);color:#fff;padding:0}
+.topo .ft{position:relative}
+.topo .ft img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.topo .tx{padding:36px var(--pad) 56px}
+.topo h1{font-size:clamp(38px,10.5vw,64px);margin-bottom:16px}
+.topo h1 em{font-style:normal;color:var(--rosa)}
+.topo p{color:#e6e7ff;max-width:34ch;margin-bottom:26px}
+.topo .bt{display:flex;flex-wrap:wrap;gap:12px}
+.nav{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px var(--pad);z-index:2}
+.nav b{font-family:'DynaPuff';background:var(--rosa);color:var(--ind);padding:8px 16px;border-radius:999px;font-size:15px}
+.nav a{background:var(--creme);color:var(--ind);font-weight:800;text-decoration:none;padding:10px 16px;border-radius:999px;font-size:14px}
+@media(min-width:860px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(100svh,820px)}.topo .ft{order:2}.topo .ft img{height:100%;aspect-ratio:auto}.topo .tx{align-self:center;padding:90px 56px 60px max(var(--pad),calc((100vw - 1120px)/2))}}
+/* faixa */
+.faixa{background:var(--rosa);color:var(--noite);padding:34px 0;text-align:center}
+.faixa .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;align-items:baseline}
+.faixa b{font-family:'DynaPuff';font-size:44px;color:var(--ind)}
+.faixa span{font-weight:700}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(32px,8vw,48px);margin-bottom:12px}
+.vit .intro{max-width:46ch;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border-radius:6px 6px 26px 6px;box-shadow:8px 8px 0 var(--rosa);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.cb{padding:20px 22px 26px}
+.num{font-family:'DynaPuff';color:var(--turq);font-size:15px}
+.cb h3{font-size:26px;margin:4px 0 8px;color:var(--ind)}
+.cb p{margin-bottom:18px}
+.peca{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:12px;background:var(--ind);color:#fff;font-weight:800;text-decoration:none}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* casa */
+.casa{background:var(--noite);color:#fff}
+.casa .dois{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.casa .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 14px 14px}
+.casa p{color:#dfe0ff;margin-bottom:14px;max-width:44ch}
+.frase{font-family:'DynaPuff';font-size:clamp(26px,6.4vw,38px);line-height:1.18;color:#fff;margin:18px 0 22px}
+.casa .fatos{list-style:none;padding:0;display:grid;gap:10px;margin-top:20px}
+.casa .fatos li{border-left:4px solid var(--rosa);padding-left:14px}
+@media(min-width:860px){.casa .dois{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}}
+/* galeria */
+.gal .g{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:26px}
+.gal img{width:100%;object-fit:cover;border-radius:18px}
+.gal .a img{aspect-ratio:4/3}.gal .b img{aspect-ratio:4/5}.gal .c img{aspect-ratio:1/1}.gal .d img{aspect-ratio:4/3}
+@media(min-width:800px){.gal .g{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .a{grid-column:span 2}.gal .d{grid-column:span 2}}
+/* depoimentos */
+.dep{background:var(--rosa2)}
+.dep .nd{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:26px}
+.dep blockquote{background:#fff;border-radius:20px;padding:26px 24px;border-top:8px solid var(--turq)}
+.dep .st{color:#b8860b;letter-spacing:.2em;font-size:18px;margin-bottom:10px}
+.dep blockquote p{white-space:pre-line}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:800;color:var(--ind)}
+@media(min-width:900px){.dep .nd{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}}
+/* pedido */
+.ped{background:var(--ind);color:#fff}
+.ped form{background:var(--creme);color:var(--noite);border-radius:26px;padding:28px 22px;margin-top:24px;max-width:640px}
+.ped fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.ped legend{font-family:'DynaPuff';font-size:22px;margin-bottom:12px;color:var(--ind)}
+.ped fieldset label{background:#fff;border:2px solid var(--rosa);border-radius:12px;padding:10px 12px;font-weight:700;display:flex;align-items:center}
+.ped label:has(input[type=checkbox]:checked){background:var(--ind);color:#fff;border-color:var(--ind)}
+.ped label:has(:focus-visible){outline:3px solid var(--turq);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--rosa);border-radius:12px;padding:0 14px;margin:6px 0 16px;font-family:inherit}
+.ped [data-msg]{background:var(--rosa2);border-radius:12px;padding:14px;margin-bottom:18px;font-size:16px}
+.ped .btn{width:100%}
+/* dúvidas */
+.duv details{border-bottom:2px solid var(--rosa);padding:6px 0}
+.duv summary{font-weight:800;font-size:18px;color:var(--ind)}
+.duv summary::after{content:'+';font-family:'DynaPuff';font-size:28px;color:var(--verm)}
+.duv details[open] summary::after{content:'−'}
+.duv details p{padding:4px 0 16px;max-width:60ch}
+.duv .wrap>div{max-width:760px}
+/* horário */
+.hor{background:var(--noite);color:#fff}
+.hor .dois{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:12px 0;border-bottom:1px solid #3b3e8c}
+.hor td:last-child{text-align:right;font-weight:800;color:var(--rosa)}
+.hor address{font-style:normal;margin-bottom:20px;color:#dfe0ff}
+.hor .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;margin-bottom:20px}
+.hor a.mp{color:var(--rosa);font-weight:800}
+@media(min-width:860px){.hor .dois{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+footer{background:var(--noite);color:#aeb0e8;text-align:center;padding:28px var(--pad) 120px;font-size:14px;border-top:1px solid #3b3e8c}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 8px 24px rgba(20,22,79,.4)}
+@media(min-width:860px){.fixo{left:auto;width:280px}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="topo">
+ <div class="nav"><b>Jardim Ceci</b><a data-btn data-botao-topo href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div>
+ <div class="ft" data-entra="foto"><div class="pic"><img src="img/doce.jpg" alt="Doce de chocolate com biscoito" width="1200" height="1200" fetchpriority="high"></div></div>
+ <div class="tx">
+  <h1 data-abre="1">Chocolate, café e <em>mesa no jardim.</em></h1>
+  <p data-abre="2">Doces, café e lanches no Jardim Ceci, em Joinville. Veja o que tem e peça direto no WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn l" href="#vitrine">Ver o que tem</a></div>
+ </div>
+</header>
+<div class="faixa"><div class="wrap"><b>4,6</b><span>nota no Google, com 702 avaliações</span></div></div>
+
+<section class="vit" id="vitrine"><div class="wrap">
+ <p class="lab">O que tem na casa</p><h2>Escolha e peça</h2>
+ <p class="intro">Cada item abre uma conversa no WhatsApp com a mensagem pronta. Os valores a gente passa na conversa.</p>
+ <div class="grid">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/doce.jpg" alt="Doce de chocolate com biscoito" width="1000" height="1000" loading="lazy"></div><div class="cb"><span class="num">01</span><h3>Doce de chocolate com biscoito</h3><p>Chocolate escorrendo e biscoito por cima.</p><a data-btn class="peca" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Doce%20de%20chocolate%20com%20biscoito.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café na taça" width="1000" height="1000" loading="lazy"></div><div class="cb"><span class="num">02</span><h3>Café na taça</h3><p>Servido na taça de vidro, na mesa do jardim.</p><a data-btn class="peca" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20na%20ta%C3%A7a.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Fatia de torta" width="1000" height="1000" loading="lazy"></div><div class="cb"><span class="num">03</span><h3>Fatia de torta</h3><p>Uma fatia no prato de barro.</p><a data-btn class="peca" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Fatia%20de%20torta.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/xicara.jpg" alt="Bebida quente na xícara" width="1000" height="1000" loading="lazy"></div><div class="cb"><span class="num">04</span><h3>Bebida quente na xícara</h3><p>Xícara rosa, pires combinando e cacau por cima.</p><a data-btn class="peca" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bebida%20quente%20na%20x%C3%ADcara.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/salgado.jpg" alt="Salgado" width="1000" height="1000" loading="lazy"></div><div class="cb"><span class="num">05</span><h3>Salgado</h3><p>Dourado, para acompanhar a xícara.</p><a data-btn class="peca" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Salgado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/lanche.jpg" alt="Lanche da tarde" width="1000" height="1000" loading="lazy"></div><div class="cb"><span class="num">06</span><h3>Lanche da tarde</h3><p>Queijo derretido e ovo por cima, com a xícara ao lado.</p><a data-btn class="peca" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Lanche%20da%20tarde.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+
+ </div>
+</div></section>
+
+<section class="casa esc"><div class="wrap dois">
+ <div data-entra="foto"><div class="pic"><img src="img/placa.jpg" alt="Placa oval do Jardim Ceci na entrada" width="1200" height="1200" loading="lazy"></div></div>
+ <div>
+  <p class="lab">O lugar</p><h2>Entre pela placa rosa</h2>
+  <p class="frase" data-palavras>Mesas lá fora, luzinhas acesas e um café na mão.</p>
+  <p>O Jardim Ceci fica na R. Chapecó, no Saguaçu. Tem mesas ao ar livre, cadeiras coloridas e fios de luz sobre o pátio.</p>
+  <ul class="fatos"><li>R. Chapecó, 101, Saguaçu, Joinville</li><li>Aberto todos os dias, a partir das 14h</li><li>Sábado e domingo também de manhã, das 9h às 13h</li></ul>
+ </div>
+</div></section>
+
+<section class="gal"><div class="wrap">
+ <p class="lab">Por dentro e por fora</p><h2>Dá uma volta pelo jardim</h2>
+ <div class="g">
+  <div class="a" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada com mesas na calçada" width="1200" height="900" loading="lazy"></div></div>
+  <div class="b" data-entra="foto"><div class="pic"><img src="img/noite.jpg" alt="Placa à noite com vaso vermelho" width="1000" height="1286" loading="lazy"></div></div>
+  <div class="c" data-entra="foto"><div class="pic"><img src="img/mesas.jpg" alt="Mesas e cadeiras coloridas" width="900" height="900" loading="lazy"></div></div>
+  <div class="d" data-entra="foto"><div class="pic"><img src="img/jardim.jpg" alt="Pátio com mesas ao ar livre" width="1200" height="900" loading="lazy"></div></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="wrap">
+ <p class="lab">No Google</p><h2>Quem deu 5 estrelas</h2>
+ <div class="nd">
+  <blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>além do ambiente lindo e acolhedor, a comida é ótima e com o preço super acessível!! recomendo demais e com certeza irei mais vezes</p><cite>Juju D., no Google</cite></blockquote>
+  <blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>Comida maaaraaavilhosa, impressionante. Tudo muuuuuito gostoso, café, lanche, doce, muito bom mesmo.
+Serviço de atendimento excelente, pessoas muito educadas e prestativas.
+Ambiente dispensa comentários, música na altura ideal, tudo limpo e muito bonito.
+Agradeço a Deus por me dar essa oportunidade 🙏🏻</p><cite>Thiago B., no Google</cite></blockquote>
+  <blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>Sou apaixonada por esse lugar. Minhas experiências são em estação de outono/inverno. Comida boa, nota-se que é artesanal. Adoro locais ao ar livre. Café servido quente (já tive experiência em outros locais servido frio e ainda café expresso), cappuccino divino. Recomendo a experiência 💕</p><cite>Síntia F., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="ped"><div class="wrap">
+ <p class="lab" style="color:var(--rosa)">Monte o pedido</p><h2>O que vai hoje?</h2>
+ <form data-pedido="5547991421776" data-oi="Oi, Jardim Ceci! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Marque o que quer</legend>
+   <label><input type="checkbox" value="doce de chocolate com biscoito">Doce de chocolate</label>
+   <label><input type="checkbox" value="café na taça">Café na taça</label>
+   <label><input type="checkbox" value="fatia de torta">Fatia de torta</label>
+   <label><input type="checkbox" value="bebida quente na xícara">Xícara quente</label>
+   <label><input type="checkbox" value="salgado">Salgado</label>
+   <label><input type="checkbox" value="lanche da tarde">Lanche da tarde</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Jardim Ceci! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="wrap"><div>
+ <p class="lab">Dúvidas</p><h2>Antes de ir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em enviar. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 14h às 20h. Sábado e domingo, das 9h às 13h e das 14h às 20h.</p></details>
+ <details><summary>Onde fica?</summary><p>R. Chapecó, 101, Saguaçu, Joinville - SC.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Posso levar meu pet?</summary><p>Um cliente conta no Google que o café é pet friendly. Se quiser ter certeza, pergunte no WhatsApp.</p></details>
+</div></div></section>
+
+<section class="hor esc"><div class="wrap dois">
+ <div><p class="lab">Horário e endereço</p><h2>Venha tomar um café</h2>
+  <address>R. Chapecó, 101, Saguaçu<br>Joinville - SC, 89221-040<br>WhatsApp (47) 99142-1776</address>
+  <div class="pic"><img src="img/fachada.jpg" alt="Fachada do Jardim Ceci" width="1200" height="900" loading="lazy"></div>
+  <a data-btn class="btn" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  <p style="margin-top:16px"><a class="mp" href="https://maps.google.com/?cid=3817551063452554954" target="_blank" rel="noopener">Ver no Google Maps</a> · <a class="mp" href="https://www.instagram.com/jardimcecicafe/" target="_blank" rel="noopener">@jardimcecicafe</a></p></div>
+ <div><table>
+  <tr><td>Segunda a sexta</td><td>14h às 20h</td></tr>
+  <tr><td>Sábado</td><td>9h às 13h, 14h às 20h</td></tr>
+  <tr><td>Domingo</td><td>9h às 13h, 14h às 20h</td></tr></table></div>
+</div></section>
+<footer>Jardim Ceci - Café · Joinville</footer>
+<div class="fixo" id="fx"><a data-btn class="btn" href="https://wa.me/5547991421776?text=Oi%2C%20Jardim%20Ceci%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
